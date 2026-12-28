@@ -1,6 +1,6 @@
-# Corvessa
+# AURÉNIS
 
-Storefront for a fictional Italian fashion house. React, TypeScript and Vite, with plain CSS.
+Website for a fictional Italian luxury fashion house. Built with React, Vite and plain CSS.
 
 ```
 npm install
@@ -11,7 +11,7 @@ npm run dev
 
 ## Schedule
 
-- [x] Day 1: research, design plan, brand identity, homepage
+- [ ] Day 1: research, design plan, brand identity, homepage
 - [ ] Day 2: product pages, category pages, bag, scroll animation
 - [ ] Day 3: 3D piece, device testing, performance, final docs
 

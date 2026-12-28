@@ -12,8 +12,8 @@ html {
 
 body {
   margin: 0;
-  background: var(--marmo);
-  color: var(--inchiostro);
+  background: var(--ivory);
+  color: var(--charcoal);
   font: 400 1rem/1.6 var(--text);
   -webkit-font-smoothing: antialiased;
 }
@@ -39,8 +39,6 @@ h2,
 h3 {
   font-family: var(--display);
   font-weight: 400;
-  /* Bodoni's hairlines disappear at its largest optical size, so hold it lower. */
-  font-variation-settings: 'opsz' 30;
   line-height: 1;
   letter-spacing: -0.03em;
   text-wrap: balance;
@@ -81,8 +79,8 @@ button {
 }
 
 ::selection {
-  background: var(--amarena);
-  color: var(--cipria);
+  background: var(--charcoal);
+  color: var(--beige);
 }
 
 .text-link {
@@ -102,8 +100,8 @@ button {
   top: 0.75rem;
   left: 0.75rem;
   padding: 0.75rem 1rem;
-  background: var(--inchiostro);
-  color: var(--marmo);
+  background: var(--charcoal);
+  color: var(--ivory);
   transform: translateY(-200%);
 }
 

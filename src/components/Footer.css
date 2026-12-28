@@ -1,8 +1,8 @@
 .footer {
   overflow: hidden;
   padding: clamp(4rem, 8vw, 7rem) var(--gutter) 1.5rem;
-  background: var(--amarena);
-  color: var(--cipria);
+  background: var(--charcoal);
+  color: var(--beige);
 }
 
 .footer-top {
@@ -31,7 +31,7 @@
 
 .footer-word {
   margin-top: clamp(3rem, 7vw, 6rem);
-  font: 400 23.5vw / 0.95 var(--display);
+  font: 400 22.5vw / 1.15 var(--display);
   font-variation-settings: 'opsz' 40;
   letter-spacing: -0.05em;
   white-space: nowrap;
@@ -44,7 +44,7 @@
 
 @media (min-width: 48rem) {
   .footer-top {
-    grid-template-columns: 1fr 1fr auto;
+    grid-template-columns: 1fr auto;
     align-items: start;
   }
 }

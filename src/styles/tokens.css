@@ -1,13 +1,13 @@
 :root {
-  --marmo: #e6e7e9;
-  --inchiostro: #17181c;
-  --amarena: #74102b;
-  --cipria: #e9c9c6;
-  --fumo: #5c5f67;
-  --line: #c3c5ca;
+  --ivory: #f7f3ea;
+  --charcoal: #232120;
+  --gold: #b79a63;
+  --beige: #e4dacb;
+  --grey: #655f57;
+  --line: #d5cbbb;
 
-  --display: 'Bodoni Moda Variable', 'Bodoni 72', Didot, serif;
-  --text: 'Instrument Sans Variable', 'Helvetica Neue', Arial, sans-serif;
+  --display: 'Cormorant Garamond Variable', Garamond, serif;
+  --text: 'Inter Variable', Arial, sans-serif;
 
   --gutter: clamp(1.125rem, 3.6vw, 3.5rem);
   --section: clamp(5.5rem, 12vw, 11rem);

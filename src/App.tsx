@@ -1,11 +1,11 @@
 import { useState } from 'react'
 import Footer from './components/Footer'
-import Header from './components/Header'
+import Navbar from './components/Navbar'
 import Collections from './sections/Collections'
 import Doors from './sections/Doors'
 import Exclusive from './sections/Exclusive'
 import Hero from './sections/Hero'
-import House from './sections/House'
+import BrandStory from './sections/BrandStory'
 import NewArrivals from './sections/NewArrivals'
 import Trending, { type Filter } from './sections/Trending'
 
@@ -15,10 +15,10 @@ export default function App() {
   return (
     <>
       <a className="skip-link" href="#main">Skip to content</a>
-      <Header />
+      <Navbar />
       <main id="main">
         <Hero />
-        <House />
+        <BrandStory />
         <NewArrivals />
         <Doors onChoose={setFilter} />
         <Collections />

@@ -7,7 +7,7 @@
 .arrivals-intro p {
   max-width: 24rem;
   margin-top: 1rem;
-  color: var(--fumo);
+  color: var(--grey);
 }
 
 /* Placed by hand: the coat leads, the small things sit around it. */

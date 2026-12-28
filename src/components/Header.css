@@ -11,7 +11,7 @@
 }
 
 .header.is-scrolled {
-  background: var(--marmo);
+  background: var(--ivory);
 }
 
 .wordmark {
@@ -32,7 +32,7 @@
 }
 
 .header-nav a:hover {
-  color: var(--amarena);
+  color: var(--charcoal);
 }
 
 .menu-button {
@@ -68,8 +68,8 @@
   margin: 0;
   padding: 0 var(--gutter) 2rem;
   border: 0;
-  background: var(--amarena);
-  color: var(--cipria);
+  background: var(--charcoal);
+  color: var(--beige);
 }
 
 .menu[open] {

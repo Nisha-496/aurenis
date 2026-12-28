@@ -1,5 +1,5 @@
 {
-  "name": "corvessa",
+  "name": "aurenis",
   "private": true,
   "version": "0.1.0",
   "type": "module",
@@ -11,7 +11,9 @@
   },
   "dependencies": {
     "@fontsource-variable/bodoni-moda": "^6.0.0",
+    "@fontsource-variable/cormorant-garamond": "^6.0.1",
     "@fontsource-variable/instrument-sans": "^6.0.0",
+    "@fontsource-variable/inter": "^6.0.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },

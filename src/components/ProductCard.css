@@ -4,7 +4,7 @@
   container-type: inline-size;
   overflow: hidden;
   aspect-ratio: var(--ratio, 4 / 5);
-  background: var(--amarena);
+  background: var(--charcoal);
 }
 
 .product-half {
@@ -37,7 +37,7 @@
   justify-content: center;
   gap: 1.5em;
   padding-inline: 1rem;
-  color: var(--cipria);
+  color: var(--beige);
   font-size: clamp(0.875rem, 3.4cqi, 1.375rem);
   line-height: 1.45;
   text-align: center;
@@ -62,7 +62,7 @@
 .swatches span {
   width: 0.875rem;
   height: 0.875rem;
-  border: 1px solid var(--cipria);
+  border: 1px solid var(--beige);
   border-radius: 50%;
 }
 
@@ -107,5 +107,5 @@
 }
 
 .product-caption p:not(.product-price) {
-  color: var(--fumo);
+  color: var(--grey);
 }

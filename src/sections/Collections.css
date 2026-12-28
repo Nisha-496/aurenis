@@ -23,7 +23,7 @@
 }
 
 .collections-list button[aria-pressed='true'] {
-  color: var(--inchiostro);
+  color: var(--charcoal);
 }
 
 .collections-list p {

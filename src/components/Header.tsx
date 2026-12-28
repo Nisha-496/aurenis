@@ -31,7 +31,7 @@ export default function Header() {
         ))}
       </nav>
 
-      <a className="wordmark" href="#top">Corvessa</a>
+      <a className="wordmark" href="#top">AURÉNIS</a>
 
       <nav className="header-nav header-nav-end" aria-label="House">
         {houseLinks.map((link) => (
@@ -43,7 +43,7 @@ export default function Header() {
 
       <dialog className="menu" ref={menu} aria-label="Menu">
         <div className="menu-top">
-          <span className="wordmark">Corvessa</span>
+          <span className="wordmark">AURÉNIS</span>
           <button className="menu-button" onClick={closeMenu}>Close</button>
         </div>
         <ul className="menu-shop">

@@ -20,11 +20,11 @@
 }
 
 .trending-filters button {
-  color: var(--fumo);
+  color: var(--grey);
 }
 
 .trending-filters button[aria-pressed='true'] {
-  color: var(--inchiostro);
+  color: var(--charcoal);
   text-decoration: underline;
   text-underline-offset: 0.4em;
 }
@@ -40,7 +40,7 @@
 }
 
 .trending-arrows button:hover {
-  color: var(--amarena);
+  color: var(--charcoal);
 }
 
 .trending-strip {

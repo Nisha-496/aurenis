@@ -1,7 +1,7 @@
 .doors {
   display: flex;
   flex-direction: column;
-  background: var(--inchiostro);
+  background: var(--charcoal);
   color: #fff;
 }
 
