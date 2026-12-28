@@ -43,7 +43,7 @@ That red is kept for those moments. If it turns up as decoration, it stops meani
 3. **New arrivals**: five pieces at different sizes, not an even grid
 4. **Women / Men**: two doors, the one you point at gets wider
 5. **Collections**: three names in large type, each swaps the photograph
-6. **Trending**: a strip you drag or scroll sideways
+6. **Trending**: a strip that scrolls sideways, filtered by women or men
 7. **Exclusive**: one made-to-order shoe, full width
 8. **Footer**: the lining
 
@@ -52,6 +52,10 @@ That red is kept for those moments. If it turns up as decoration, it stops meani
 - Works from 360px up. Anything that happens on hover also happens on tap and keyboard focus.
 - `prefers-reduced-motion` switches the movement off.
 - No button without a function. Search and bag appear on day 2, when they work.
+
+## Photography
+
+All photos are from Unsplash under the Unsplash licence and are stand-ins for a real campaign shoot. Sources are listed in [image-sources.md](image-sources.md).
 
 ## Next
 

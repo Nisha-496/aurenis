@@ -1,0 +1,91 @@
+.hero {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  height: 100svh;
+  min-height: 38rem;
+  max-height: 68rem;
+  padding: var(--header) var(--gutter) 2rem;
+}
+
+.hero h1 {
+  position: absolute;
+  bottom: 24%;
+  left: var(--gutter);
+  font-size: clamp(5rem, 17.5vw, 19rem);
+  line-height: 0.82;
+  letter-spacing: -0.045em;
+}
+
+.hero h1 span {
+  display: block;
+}
+
+/* Multiplied over the headline, so the letters read through the tulle. */
+.hero-photo {
+  position: absolute;
+  top: 0;
+  right: -14%;
+  width: 118%;
+  height: 82%;
+  mix-blend-mode: multiply;
+  filter: brightness(1.12);
+  mask-image: linear-gradient(to right, transparent, #000 18%), linear-gradient(to top, transparent, #000 12%);
+  mask-composite: intersect;
+  animation: hero-settle 2.4s var(--drape) both;
+}
+
+.hero-copy {
+  max-width: 21rem;
+  margin-top: auto;
+}
+
+@media (min-width: 60rem) {
+  .hero h1 {
+    bottom: 22%;
+    font-size: min(21vw, 40svh, 25rem);
+  }
+
+  .hero-photo {
+    right: 0;
+    width: auto;
+    height: 108%;
+    aspect-ratio: 0.72;
+  }
+}
+
+.hero-curtain::before,
+.hero-curtain::after {
+  content: '';
+  position: fixed;
+  z-index: 30;
+  inset: 0 50% 0 0;
+  background: var(--amarena);
+  animation: curtain-left 1.5s 0.15s var(--drape) both;
+}
+
+.hero-curtain::after {
+  inset: 0 0 0 50%;
+  animation-name: curtain-right;
+}
+
+@keyframes curtain-left {
+  to {
+    transform: translateX(-100%);
+    visibility: hidden;
+  }
+}
+
+@keyframes curtain-right {
+  to {
+    transform: translateX(100%);
+    visibility: hidden;
+  }
+}
+
+@keyframes hero-settle {
+  from {
+    transform: scale(1.12);
+  }
+}
