@@ -1,0 +1,66 @@
+/* Phones: one panel under the other */
+.panels {
+  display: grid;
+}
+
+.panel {
+  position: relative;
+  overflow: hidden;
+  height: 80svh;
+  min-height: 30rem;
+}
+
+.panel img {
+  transition: transform 1.2s ease-out;
+}
+
+.panel:hover img {
+  transform: scale(1.03);
+}
+
+/* Darkens only the lower part, so the text reads and the face stays clear */
+.panel::after {
+  content: '';
+  position: absolute;
+  inset: 45% 0 0;
+  background: linear-gradient(transparent, rgb(36 35 33 / 0.85));
+}
+
+.panel-text {
+  position: absolute;
+  z-index: 1;
+  bottom: clamp(2rem, 4vw, 3.5rem);
+  left: var(--gutter);
+  right: var(--gutter);
+  color: var(--ivory);
+}
+
+.panel-text p {
+  margin-block: 0.75rem 1.75rem;
+}
+
+.panel-text a {
+  display: inline-block;
+  padding: 1rem 1.75rem;
+  background: var(--ivory);
+  color: var(--charcoal);
+  font-size: 0.8125rem;
+  letter-spacing: 0.08em;
+  transition: background-color 0.3s;
+}
+
+.panel-text a:hover {
+  background: var(--beige);
+}
+
+/* Tablet and desktop: two equal halves */
+@media (min-width: 48rem) {
+  .panels {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .panel {
+    height: calc(100svh - var(--header));
+    max-height: 60rem;
+  }
+}

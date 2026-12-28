@@ -2,7 +2,7 @@ import { useState } from 'react'
 import Footer from './components/Footer'
 import Navbar from './components/Navbar'
 import Collections from './sections/Collections'
-import Doors from './sections/Doors'
+import MenWomen from './sections/MenWomen'
 import Exclusive from './sections/Exclusive'
 import Hero from './sections/Hero'
 import BrandStory from './sections/BrandStory'
@@ -20,7 +20,7 @@ export default function App() {
         <Hero />
         <BrandStory />
         <NewArrivals />
-        <Doors onChoose={setFilter} />
+        <MenWomen onExplore={setFilter} />
         <Collections />
         <Trending filter={filter} onFilter={setFilter} />
         <Exclusive />
