@@ -25,7 +25,7 @@ AURÉNIS comes from Aura and Nisha. The direction is quiet luxury: one strong ph
 | Hero | Full-screen photo, text bottom left, "Elegance Beyond Time" | Done |
 | Brand Story | "Our Philosophy", text left, photo right | Done |
 | Footer | Charcoal, centred name, five links, tagline | Done |
-| New Arrivals | To decide | First draft |
+| New Arrivals | Four products, 4 columns on desktop, 2 on mobile, slow zoom on hover | Done |
 | Men and Women | To decide | First draft |
 | Collections, Trending, Exclusive | To decide | First draft |
 
