@@ -1,0 +1,70 @@
+.bag {
+  max-width: 52rem;
+  min-height: 60vh;
+  margin-inline: auto;
+  padding: 3rem var(--gutter) var(--section);
+}
+
+.bag h1 {
+  margin-bottom: 2rem;
+  font-size: clamp(2.5rem, 5vw, 4rem);
+}
+
+.bag li {
+  display: grid;
+  grid-template-columns: 6rem 1fr auto;
+  gap: 1rem;
+  padding-block: 1.5rem;
+  border-top: 1px solid var(--line);
+}
+
+.bag-photo {
+  aspect-ratio: 3 / 4;
+}
+
+.bag li h2 {
+  font-size: 1.375rem;
+  letter-spacing: 0;
+}
+
+.bag li p {
+  color: var(--grey);
+  font-size: 0.9375rem;
+}
+
+.bag li .bag-price {
+  color: var(--charcoal);
+}
+
+.bag-quantity {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 0.75rem;
+}
+
+.bag-quantity button {
+  min-width: 2.75rem;
+  min-height: 2.75rem;
+  border: 1px solid var(--line);
+}
+
+.bag-quantity .bag-remove {
+  border: 0;
+  text-decoration: underline;
+  text-underline-offset: 0.3em;
+}
+
+.bag-total {
+  display: flex;
+  justify-content: space-between;
+  padding-block: 1.5rem;
+  border-top: 1px solid var(--charcoal);
+  font-size: 1.25rem;
+}
+
+.bag-note {
+  color: var(--grey);
+  font-size: 0.875rem;
+}

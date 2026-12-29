@@ -3,8 +3,8 @@ import './Navbar.css'
 
 const leftLinks = [
   { label: 'Home', href: '#top' },
-  { label: 'Men', href: '#men' },
-  { label: 'Women', href: '#women' },
+  { label: 'Men', href: '#/men' },
+  { label: 'Women', href: '#/women' },
 ]
 
 const rightLinks = [
@@ -12,7 +12,7 @@ const rightLinks = [
   { label: 'Our Story', href: '#house' },
 ]
 
-export default function Navbar() {
+export default function Navbar({ bagCount }) {
   // Only used on phones and tablets, where the links sit behind the Menu button.
   const [open, setOpen] = useState(false)
 
@@ -26,6 +26,10 @@ export default function Navbar() {
   return (
     <header className="navbar">
       <a className="navbar-brand" href="#top">AURÉNIS</a>
+
+      <a className="navbar-bag" href="#/bag" onClick={() => setOpen(false)}>
+        Bag ({bagCount})
+      </a>
 
       <button
         className="navbar-toggle"

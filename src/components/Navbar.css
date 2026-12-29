@@ -23,6 +23,15 @@
   font-size: 0.875rem;
 }
 
+/* Bag sits left on phones and tablets, right on desktop */
+.navbar-bag {
+  position: absolute;
+  z-index: 1;
+  left: var(--gutter);
+  font-size: 0.875rem;
+  line-height: 2.75rem;
+}
+
 /* Phone and tablet: links drop down below the bar */
 .navbar-links {
   display: none;
@@ -50,6 +59,11 @@
     display: none;
   }
 
+  .navbar-bag {
+    right: var(--gutter);
+    left: auto;
+  }
+
   .navbar-links,
   .navbar-links.is-open {
     display: flex;
@@ -57,6 +71,7 @@
     justify-content: space-between;
     inset: 0;
     padding-block: 0;
+    padding-right: calc(var(--gutter) + 5rem);
   }
 
   .navbar-links div {

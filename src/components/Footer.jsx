@@ -2,8 +2,8 @@ import './Footer.css'
 
 const links = [
   { label: 'Home', href: '#top' },
-  { label: 'Men', href: '#men' },
-  { label: 'Women', href: '#women' },
+  { label: 'Men', href: '#/men' },
+  { label: 'Women', href: '#/women' },
   { label: 'Collections', href: '#collections' },
   { label: 'Our Story', href: '#house' },
 ]

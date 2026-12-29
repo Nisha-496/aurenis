@@ -4,10 +4,18 @@ import ProductGrid from '../components/ProductGrid'
 import { formatPrice, products } from '../data/products'
 import './ProductPage.css'
 
-export default function ProductPage({ product }) {
+export default function ProductPage({ product, onAdd }) {
   const [colour, setColour] = useState(product.colours[0].name)
   // With only one size there is nothing to choose, so it is picked already.
   const [size, setSize] = useState(product.sizes.length === 1 ? product.sizes[0] : '')
+
+  const [message, setMessage] = useState('')
+
+  const addToBag = () => {
+    if (!size) return setMessage('Please choose a size.')
+    onAdd({ id: product.id, colour, size })
+    setMessage('Added to your bag.')
+  }
 
   const related = products
     .filter((other) => other.id !== product.id)
@@ -52,6 +60,11 @@ export default function ProductPage({ product }) {
               </label>
             ))}
           </fieldset>
+
+          <button className="pdp-add" onClick={addToBag}>ADD TO BAG</button>
+          <p className="pdp-message" role="status">
+            {message} {message.startsWith('Added') && <a className="text-link" href="#/bag">View bag</a>}
+          </p>
         </div>
       </div>
 

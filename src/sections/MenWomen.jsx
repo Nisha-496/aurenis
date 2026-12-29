@@ -28,7 +28,7 @@ export default function MenWomen() {
           <div className="panel-text">
             <h2>{panel.title}</h2>
             <p>{panel.text}</p>
-            <a href="#trending">{panel.button}</a>
+            <a href={`#/${panel.id}`}>{panel.button}</a>
           </div>
         </div>
       ))}

@@ -125,3 +125,22 @@
     align-self: start;
   }
 }
+
+.pdp-add {
+  width: 100%;
+  min-height: 3.25rem;
+  margin-top: 2rem;
+  background: var(--charcoal);
+  color: var(--ivory);
+  font-size: 0.8125rem;
+  letter-spacing: 0.1em;
+}
+
+.pdp-add:hover {
+  background: #3a3734;
+}
+
+.pdp-message {
+  min-height: 2.5rem;
+  font-size: 0.9375rem;
+}
