@@ -8,7 +8,6 @@ export default function SilkStudy() {
   useEffect(() => {
     const canvas = canvasRef.current
 
-    // Scene holds the objects, camera looks at them, renderer draws them
     const scene = new THREE.Scene()
     const camera = new THREE.PerspectiveCamera(35, canvas.clientWidth / canvas.clientHeight, 0.1, 100)
     camera.position.z = 6
@@ -16,23 +15,42 @@ export default function SilkStudy() {
     const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true })
     renderer.setSize(canvas.clientWidth, canvas.clientHeight, false)
 
-    // A mesh is a shape plus a material
-    const geometry = new THREE.BoxGeometry(1.5, 1.5, 1.5)
-    const material = new THREE.MeshNormalMaterial()
-    const cube = new THREE.Mesh(geometry, material)
-    scene.add(cube)
+    const geometry = new THREE.PlaneGeometry(2.8, 3, 60, 60)
+    const material = new THREE.MeshStandardMaterial({
+      color: '#74102b',
+      roughness: 0.35,
+      metalness: 0.3,
+      side: THREE.DoubleSide,
+    })
+    const cloth = new THREE.Mesh(geometry, material)
+    scene.add(cloth)
 
-    // Draw again and again, turning the cube a little each time
+    const light = new THREE.DirectionalLight('#ffffff', 2.5)
+    light.position.set(-3, 2, 4)
+    scene.add(light, new THREE.AmbientLight('#ffffff', 0.8))
+
+
+    const points = geometry.attributes.position
     let frame
-    const animate = () => {
-      cube.rotation.x += 0.005
-      cube.rotation.y += 0.01
+
+    const animate = (time) => {
+      const t = time * 0.001 // milliseconds to seconds
+
+      for (let i = 0; i < points.count; i++) {
+        const x = points.getX(i)
+        const y = points.getY(i)
+        const loose = (1.5 - y) / 3 // 0 at the top, 1 at the bottom
+        const z = Math.sin(x * 3 + t * 1.5) * 0.18 * loose + Math.sin(y * 2 + t) * 0.06
+        points.setZ(i, z)
+      }
+      points.needsUpdate = true
+      geometry.computeVertexNormals()
+cloth.rotation.y = Math.sin(t * 0.4) * 0.35
       renderer.render(scene, camera)
       frame = requestAnimationFrame(animate)
     }
-    animate()
+    frame = requestAnimationFrame(animate)
 
-    // Clean up when the section is removed from the page
     return () => {
       cancelAnimationFrame(frame)
       geometry.dispose()
