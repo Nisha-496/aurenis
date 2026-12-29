@@ -6,6 +6,7 @@ import MenWomen from '../sections/MenWomen'
 import NewArrivals from '../sections/NewArrivals'
 import Trending from '../sections/Trending'
 import { useScrollEffects } from '../useScrollEffects'
+import SilkStudy from '../sections/SilkStudy'  
 
 export default function Home() {
   useScrollEffects()
@@ -18,6 +19,7 @@ export default function Home() {
       <MenWomen />
       <Collections />
       <Trending />
+      <SilkStudy />
       <Exclusive />
     </>
   )
