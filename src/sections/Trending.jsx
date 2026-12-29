@@ -17,7 +17,7 @@ export default function Trending() {
   )
 
   return (
-    <section className="trending" id="trending">
+    <section className="trending" id="trending" data-reveal>
       <h2>Trending</h2>
 
       <div className="trending-filters" role="group" aria-label="Filter trending pieces">

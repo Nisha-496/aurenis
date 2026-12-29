@@ -25,7 +25,7 @@ export default function MenWomen() {
         <div className="panel" id={panel.id} key={panel.id}>
           <Photo name={panel.id} alt={panel.alt} focus="50% 25%" sizes="(min-width: 48rem) 50vw, 100vw" />
 
-          <div className="panel-text">
+          <div className="panel-text" data-reveal>
             <h2>{panel.title}</h2>
             <p>{panel.text}</p>
             <a href={`#/${panel.id}`}>{panel.button}</a>

@@ -11,8 +11,8 @@ npm run dev
 
 ## Schedule
 
-- [ ] Day 1: research, design plan, brand identity, homepage
-- [ ] Day 2: product pages, category pages, bag, scroll animation
+- [x] Day 1: research, design plan, brand identity, homepage
+- [x] Day 2: product pages, category pages, bag, scroll animation
 - [ ] Day 3: 3D piece, device testing, performance, final docs
 
 The design plan is in [docs/design-plan.md](docs/design-plan.md).

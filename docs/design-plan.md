@@ -38,13 +38,14 @@ Design observations from three luxury fashion houses. These are principles to le
 | New Arrivals | Four products, 4 columns on desktop, 2 on mobile, slow zoom on hover | Done |
 | Men and Women | Two equal panels, text and button bottom left, stacked on mobile | Done |
 | Exclusive Collection | "The Signature Edit", black gown photo left, text right | Done |
-| Collections and Trending | To decide | First draft |
+| Collections | Three photo cards, each opening its own page | Done |
+| Trending | Product grid with All, Women and Men filters | Done |
 
 ## Rules
 
 - Must work on desktop, tablet and mobile.
 - Animation stays subtle, and turns off when the device asks for reduced motion.
-- No button without a function. Search and bag come on day 2, when they work.
+- No button without a function. The bag works; search is not built.
 
 ## Photos
 

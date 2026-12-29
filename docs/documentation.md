@@ -1,6 +1,6 @@
 # Technology and animation
 
-Status: end of day 1. Updated as the project grows.
+Status: end of day 2. Updated as the project grows.
 
 ## Technology
 
@@ -8,8 +8,8 @@ Status: end of day 1. Updated as the project grows.
 | --- | --- |
 | React 19 | Building the page from components |
 | Vite 8 | Development server and production build |
-| CSS | Layout, responsive design and all animation so far |
-| JavaScript, with some TypeScript | Finished sections are JavaScript; the remaining draft sections are TypeScript |
+| CSS | Layout, responsive design and animation |
+| JavaScript, with some TypeScript | Sections and pages are JavaScript; the app entry and photo component are TypeScript |
 | Fontsource | Cormorant Garamond and Inter, served with the site |
 | Git and GitHub | Version control |
 
@@ -17,6 +17,7 @@ Status: end of day 1. Updated as the project grows.
 
 - `src/components`: parts used around the page, such as the navbar and footer
 - `src/sections`: the homepage sections, one file each
+- `src/pages`: product, listing and bag pages
 - `src/data`: product and collection details
 - `src/styles`: colours, fonts and shared styles
 - `public/images`: photos, each in two or three sizes so phones download smaller files
@@ -30,6 +31,9 @@ Status: end of day 1. Updated as the project grows.
 | Brand Story | Text and photo rise and fade in on scroll | IntersectionObserver adds a class, CSS transition does the rest |
 | New Arrivals | Photo zooms to 104% on hover | CSS transform |
 | Men and Women, Exclusive | Photo zooms to 103% on hover | CSS transform |
+| Sections below the hero | Rise and fade in on scroll | IntersectionObserver, CSS transition |
+| Brand Story and Exclusive photos | Move slightly slower than the page (parallax) | Scroll listener with requestAnimationFrame |
+| Collections | Photo zooms to 104% on hover | CSS transform |
 | Navbar and footer links | Thin gold line on hover | CSS transition |
 
 Animation is switched off when the device asks for reduced motion.
@@ -38,9 +42,14 @@ Animation is switched off when the device asks for reduced motion.
 
 CSS Grid and media queries at 768px and 960px. Below 960px the navbar links move behind a Menu button.
 
+## Pages and bag
+
+Addresses after `#/` open separate pages (product, Men, Women, each collection, The Signature Edit and the bag), so no router library is needed. The bag is saved in the browser with localStorage. There is no checkout or payment.
+
+Product pages show the photo and a closer crop of it. Choosing a colour does not change the photo, because there is one photo per product.
+
 ## Still to come
 
-- Day 2: product pages, shopping bag, remaining sections and scroll animation
 - Day 3: a 3D feature with Three.js or React Three Fiber, final testing and deployment
 
 ## Run it

@@ -4,7 +4,7 @@ import './Exclusive.css'
 export default function Exclusive() {
   return (
     <section className="exclusive" id="exclusive">
-      <div className="exclusive-photo">
+      <div className="exclusive-photo" data-parallax>
         <Photo
           name="couture"
           alt="Model in a long black evening gown on a garden staircase"
@@ -13,11 +13,10 @@ export default function Exclusive() {
         />
       </div>
 
-      <div className="exclusive-text">
+      <div className="exclusive-text" data-reveal>
         <h2>The Signature Edit</h2>
         <p>A distinctive expression of craftsmanship, confidence and timeless sophistication.</p>
-        {/* Goes to Collections until the exclusive products page is built. */}
-        <a className="text-link" href="#collections">DISCOVER THE EXCLUSIVE EDIT →</a>
+        <a className="text-link" href="#/exclusive">DISCOVER THE EXCLUSIVE EDIT →</a>
       </div>
     </section>
   )

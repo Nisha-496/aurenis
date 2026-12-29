@@ -5,8 +5,11 @@ import Hero from '../sections/Hero'
 import MenWomen from '../sections/MenWomen'
 import NewArrivals from '../sections/NewArrivals'
 import Trending from '../sections/Trending'
+import { useScrollEffects } from '../useScrollEffects'
 
 export default function Home() {
+  useScrollEffects()
+
   return (
     <>
       <Hero />

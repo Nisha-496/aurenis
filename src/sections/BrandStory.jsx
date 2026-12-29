@@ -39,7 +39,7 @@ export default function BrandStory() {
         </p>
       </div>
 
-      <div className="story-image">
+      <div className="story-image" data-parallax>
         <Photo
           name="workroom"
           alt="Grey checked dinner jacket with a black bow tie on a tailor's stand"
