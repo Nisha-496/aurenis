@@ -1,63 +1,52 @@
+/* Phones: photo first, text under it */
 .exclusive {
-  position: relative;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  gap: 18rem;
-  overflow: hidden;
-  min-height: min(100svh - var(--header), 64rem);
-  padding: clamp(4rem, 8vw, 7rem) var(--gutter) 2.5rem;
-  background: #14100d;
-  color: #f1e9e2;
+  display: grid;
+  background: var(--beige);
 }
 
 .exclusive-photo {
-  position: absolute;
-  inset: 0;
+  overflow: hidden;
+  aspect-ratio: 4 / 5;
 }
 
-/* Drop the photo on phones so the text clears the shoe. */
-@media (max-width: 47.99rem) {
-  .exclusive-photo {
-    inset: 6rem 0 -6rem;
-    mask-image: linear-gradient(transparent, #000 8rem);
-  }
+.exclusive-photo img {
+  transition: transform 1.2s ease-out;
 }
 
-.exclusive-text,
-.exclusive dl {
-  position: relative;
+.exclusive-photo:hover img {
+  transform: scale(1.03);
 }
 
-.exclusive h2 {
-  font-size: clamp(3rem, 7.5vw, 7.5rem);
+.exclusive-text {
+  padding: clamp(3.5rem, 8vw, 7rem) var(--gutter);
 }
 
 .exclusive-text p {
-  max-width: 29rem;
-  margin-top: 1.5rem;
+  max-width: 26rem;
+  margin-block: 1.5rem 2rem;
+  line-height: 1.75;
 }
 
-.exclusive dl {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 1rem clamp(2rem, 6vw, 6rem);
+.exclusive-text a {
+  font-size: 0.8125rem;
+  letter-spacing: 0.08em;
 }
 
-.exclusive dt {
-  font-size: 0.875rem;
-  opacity: 0.8;
-}
-
-@media (min-width: 60rem) {
-  .exclusive-text {
-    display: flex;
-    align-items: start;
-    justify-content: space-between;
-    gap: 3rem;
+/* Side by side from tablet up: photo left, text right */
+@media (min-width: 48rem) {
+  .exclusive {
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
   }
 
-  .exclusive-text p {
-    margin-top: 0.75rem;
+  .exclusive-photo {
+    aspect-ratio: auto;
+    height: calc(100svh - var(--header));
+    min-height: 32rem;
+    max-height: 56rem;
+  }
+
+  .exclusive-text {
+    padding-inline: clamp(2rem, 7vw, 8rem);
   }
 }

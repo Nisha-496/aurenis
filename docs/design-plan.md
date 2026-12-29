@@ -2,6 +2,16 @@
 
 AURÉNIS comes from Aura and Nisha. The direction is quiet luxury: one strong photograph, elegant type, plenty of space and very little movement.
 
+## Research
+
+Design observations from three luxury fashion houses. These are principles to learn from, not layouts to copy.
+
+| Brand | What works | What AURÉNIS takes from it |
+| --- | --- | --- |
+| Gucci | Strong editorial fashion imagery, clear category navigation | Impactful photography and simple navigation |
+| Prada | Well-organised collection categories, a good balance of products and storytelling | Clearly separated, curated collections |
+| Valentino | Prominent New Arrivals and featured products, elegant product photography | A premium presentation for exclusive collections |
+
 ## Colour
 
 | Name | Hex | Use |
@@ -27,7 +37,8 @@ AURÉNIS comes from Aura and Nisha. The direction is quiet luxury: one strong ph
 | Footer | Charcoal, centred name, five links, tagline | Done |
 | New Arrivals | Four products, 4 columns on desktop, 2 on mobile, slow zoom on hover | Done |
 | Men and Women | Two equal panels, text and button bottom left, stacked on mobile | Done |
-| Collections, Trending, Exclusive | To decide | First draft |
+| Exclusive Collection | "The Signature Edit", black gown photo left, text right | Done |
+| Collections and Trending | To decide | First draft |
 
 ## Rules
 

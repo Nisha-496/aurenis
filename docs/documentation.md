@@ -29,7 +29,7 @@ Status: end of day 1. Updated as the project grows.
 | Hero text | Heading, line and button fade up one after another | CSS keyframes with delays |
 | Brand Story | Text and photo rise and fade in on scroll | IntersectionObserver adds a class, CSS transition does the rest |
 | New Arrivals | Photo zooms to 104% on hover | CSS transform |
-| Men and Women | Photo zooms to 103% on hover | CSS transform |
+| Men and Women, Exclusive | Photo zooms to 103% on hover | CSS transform |
 | Navbar and footer links | Thin gold line on hover | CSS transition |
 
 Animation is switched off when the device asks for reduced motion.
