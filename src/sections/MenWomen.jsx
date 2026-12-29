@@ -18,9 +18,7 @@ const panels = [
   },
 ]
 
-// Until the Men and Women pages exist, each button opens the Trending
-// section already filtered to that group.
-export default function MenWomen({ onExplore }) {
+export default function MenWomen() {
   return (
     <section className="panels" aria-label="Men and women">
       {panels.map((panel) => (
@@ -30,7 +28,7 @@ export default function MenWomen({ onExplore }) {
           <div className="panel-text">
             <h2>{panel.title}</h2>
             <p>{panel.text}</p>
-            <a href="#trending" onClick={() => onExplore(panel.id)}>{panel.button}</a>
+            <a href="#trending">{panel.button}</a>
           </div>
         </div>
       ))}

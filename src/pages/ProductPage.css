@@ -1,0 +1,127 @@
+.pdp {
+  padding: 2rem var(--gutter) var(--section);
+}
+
+.pdp-main {
+  display: grid;
+  gap: 2rem;
+}
+
+.pdp-photos {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  align-self: start;
+}
+
+.pdp-photos > div {
+  overflow: hidden;
+  aspect-ratio: 3 / 4;
+}
+
+/* On phones only the full photo is large; the close view sits under it */
+.pdp-photos > div:first-child,
+.pdp-detail {
+  grid-column: 1 / -1;
+}
+
+.pdp-detail img {
+  transform: scale(2);
+}
+
+.pdp-info h1 {
+  font-size: clamp(2.25rem, 4vw, 3.5rem);
+}
+
+.pdp-info > p {
+  margin-top: 1rem;
+}
+
+.pdp-price {
+  font-size: 1.25rem;
+}
+
+.pdp fieldset {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin: 2rem 0 0;
+  padding: 0;
+  border: 0;
+}
+
+.pdp legend {
+  margin-bottom: 0.75rem;
+  padding: 0;
+  font-size: 0.875rem;
+}
+
+.pdp label {
+  position: relative;
+  cursor: pointer;
+}
+
+.pdp input {
+  position: absolute;
+  opacity: 0;
+}
+
+.pdp-swatch span:not(.sr-only) {
+  display: block;
+  width: 2.25rem;
+  height: 2.25rem;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+}
+
+.pdp-swatch input:checked + span {
+  box-shadow: 0 0 0 3px var(--ivory), 0 0 0 4px var(--charcoal);
+}
+
+.pdp-size span {
+  display: grid;
+  place-items: center;
+  min-width: 3rem;
+  height: 2.75rem;
+  padding-inline: 0.75rem;
+  border: 1px solid var(--line);
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.pdp-size input:checked + span {
+  border-color: var(--charcoal);
+  background: var(--charcoal);
+  color: var(--ivory);
+}
+
+.pdp input:focus-visible + span {
+  outline: 2px solid var(--charcoal);
+  outline-offset: 4px;
+}
+
+.pdp-related {
+  margin-top: var(--section);
+}
+
+.pdp-related h2 {
+  margin-bottom: 2rem;
+  font-size: clamp(2rem, 3.5vw, 3rem);
+}
+
+@media (min-width: 60rem) {
+  .pdp-main {
+    grid-template-columns: 2fr 1fr;
+    gap: 4rem;
+  }
+
+  .pdp-photos > div:first-child,
+  .pdp-detail {
+    grid-column: auto;
+  }
+
+  .pdp-info {
+    position: sticky;
+    top: calc(var(--header) + 2rem);
+    align-self: start;
+  }
+}
