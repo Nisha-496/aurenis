@@ -1,6 +1,6 @@
 # Technology and animation
 
-Status: end of day 2. Updated as the project grows.
+Live website: https://aurenis-zeta.vercel.app
 
 ## Technology
 
@@ -10,6 +10,7 @@ Status: end of day 2. Updated as the project grows.
 | Vite 8 | Development server and production build |
 | CSS | Layout, responsive design and animation |
 | JavaScript, with some TypeScript | Sections and pages are JavaScript; the app entry and photo component are TypeScript |
+| Three.js | The 3D gown |
 | Fontsource | Cormorant Garamond and Inter, served with the site |
 | Git and GitHub | Version control |
 
@@ -48,9 +49,9 @@ Addresses after `#/` open separate pages (product, Men, Women, each collection, 
 
 Product pages show the photo and a closer crop of it. Choosing a colour does not change the photo, because there is one photo per product.
 
-## Still to come
+## 3D
 
-- Day 3: a 3D feature with Three.js or React Three Fiber, final testing and deployment
+The Gown Study is a gown on a mannequin made with Three.js. The dress is a side outline turned into a round shape, with pleats added to the skirt and lit by two lights. It turns slowly, can be turned by dragging and has four colours.
 
 ## Run it
 

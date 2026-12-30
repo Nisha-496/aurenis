@@ -7,5 +7,40 @@
 .silk canvas {
   display: block;
   width: 100%;
-  height: 28rem;
+  height: 36rem;
+}
+.silk-colours {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.silk-colours button {
+  width: 2.5rem;
+  height: 2.5rem;
+  border: 1px solid var(--grey);
+  border-radius: 50%;
+}
+
+.silk-colours button[aria-pressed='true'] {
+  outline: 2px solid var(--gold);
+  outline-offset: 3px;
+}
+
+.silk canvas {
+  cursor: grab;
+  touch-action: pan-y;
+}
+
+.silk {
+  text-align: center;
+}
+
+.silk p {
+  margin-top: 1rem;
+  color: var(--beige);
+}
+
+.silk-colours {
+  justify-content: center;
 }
