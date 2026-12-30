@@ -1,6 +1,8 @@
 # AURÉNIS
 
-Website for a fictional Italian luxury fashion house. Built with React, Vite and plain CSS.
+Website for a fictional Italian luxury fashion house. Built with React, Vite, Three.js and plain CSS.
+
+Live website: https://aurenis-zeta.vercel.app
 
 ```
 npm install
@@ -13,6 +15,6 @@ npm run dev
 
 - [x] Day 1: research, design plan, brand identity, homepage
 - [x] Day 2: product pages, category pages, bag, scroll animation
-- [ ] Day 3: 3D piece, device testing, performance, final docs
+- [x] Day 3: 3D gown, screen size checks, faster loading, final docs
 
-The design plan is in [docs/design-plan.md](docs/design-plan.md).
+The design plan is in [docs/design-plan.md](docs/design-plan.md), and the technology and animation notes are in [docs/documentation.md](docs/documentation.md).
